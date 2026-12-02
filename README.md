@@ -1,70 +1,101 @@
-# Getting Started with Create React App
+# Calculadora React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Aplicação web de calculadora desenvolvida com React, permitindo realizar operações matemáticas básicas por meio de uma interface interativa e intuitiva.
 
-## Available Scripts
+## 🧮 Sobre o projeto
 
-In the project directory, you can run:
+O **Calculadora React** é um projeto desenvolvido para praticar conceitos fundamentais do React, incluindo componentização, gerenciamento de estado e manipulação de eventos.
 
-### `npm start`
+A aplicação oferece uma interface para realizar cálculos matemáticos, com atualização dinâmica dos valores conforme as interações do usuário.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## ✨ Funcionalidades
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Adição.
+- Subtração.
+- Multiplicação.
+- Divisão.
+- Limpeza dos valores.
+- Exibição dos resultados.
+- Interface interativa.
+- Gerenciamento de estado com React Hooks.
 
-### `npm test`
+## 🛠️ Tecnologias utilizadas
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Tecnologia | Aplicação |
+|---|---|
+| React | Construção da interface |
+| JavaScript | Implementação da lógica |
+| HTML5 | Estrutura da aplicação |
+| CSS3 | Estilização |
+| Create React App | Ambiente de desenvolvimento |
 
-### `npm run build`
+## 📂 Estrutura do projeto
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```text
+calculadora-react/
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── index.css
+├── package.json
+└── package-lock.json
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ⚙️ Instalação e execução
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Pré-requisitos
 
-### `npm run eject`
+- Node.js
+- npm
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 1. Clone o repositório
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+git clone https://github.com/cleanthob/calculadora-react.git
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 2. Entre na pasta do projeto
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+cd calculadora-react
+```
 
-## Learn More
+### 3. Instale as dependências
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm install
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 4. Execute a aplicação
 
-### Code Splitting
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+A aplicação estará disponível em:
 
-### Analyzing the Bundle Size
+```text
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📦 Scripts disponíveis
 
-### Making a Progressive Web App
+| Comando | Descrição |
+|---|---|
+| `npm start` | Inicia o ambiente de desenvolvimento |
+| `npm test` | Executa os testes |
+| `npm run build` | Gera a versão de produção |
+| `npm run eject` | Expõe as configurações internas do Create React App |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🎯 Objetivo
 
-### Advanced Configuration
+O projeto foi desenvolvido para consolidar conhecimentos em desenvolvimento front-end, componentização, gerenciamento de estados e lógica de programação utilizando React.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+**Desenvolvido por Cleantho Beltrão**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[GitHub](https://github.com/cleanthob) · [LinkedIn](https://www.linkedin.com/in/cleantho-beltrao/)
